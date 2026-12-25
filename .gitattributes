@@ -1,3 +1,5 @@
+* text=auto eol=lf
+
 # Preserve third-party source and license text verbatim without applying the
 # repository's whitespace policy to upstream formatting.
 vendor/gource/** -whitespace
